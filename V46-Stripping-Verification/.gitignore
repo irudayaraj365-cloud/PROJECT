@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+v46_stripping_data/
+*.db
+*.sqlite
+*.sqlite3
